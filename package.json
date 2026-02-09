@@ -1,0 +1,39 @@
+{
+  "name": "lambda-classificadora",
+  "version": "1.0.0",
+  "description": "Lambda Classificadora de Reclamações usando Regex",
+  "author": "MVC Angular JS",
+  "license": "MIT",
+  "keywords": [
+    "lambda",
+    "aws",
+    "dynamodb",
+    "regex",
+    "classification",
+    "complaints",
+    "c#",
+    "dotnet"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wedsis13-beep/wed-dev.git"
+  },
+  "structure": {
+    "MVCAngularJS.Entidade": "Camada de Entidades (Modelos de Dados)",
+    "MVCAngularJS.Dominio": "Camada de Domínio (Lógica de Classificação)",
+    "MVCAngularJS.Aplicacao": "Camada de Aplicação (Serviços e Repositório)",
+    "MVCAngularJS.Lambda": "Handler da Função AWS Lambda",
+    "MVCAngularJS.Exemplo": "Exemplos de Uso",
+    "MVCAngularJS.Tests": "Testes Unitários"
+  },
+  "technologies": [
+    ".NET 6.0",
+    "C# 10",
+    "AWS Lambda",
+    "AWS DynamoDB",
+    "Regex",
+    "xUnit",
+    "Moq",
+    "Dependency Injection"
+  ]
+}

@@ -1,0 +1,91 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build lock files
+.terraform.lock.hcl
+package-lock.json
+
+# Published files
+publish/
+publishprofiles/
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/packages/
+
+# Rider
+.idea/
+*.sln.iml
+riderModule.xml
+_ReSharper.*/
+
+# dotCover
+.dotCover/
+
+# OpenCover
+OpenCover/
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# AWS Lambda
+function.zip
+sam-tests/
+
+# DynamoDB local
+dynamodb_local_latest.tar.gz
+dynamodb_local/
+
+# Environment variables
+.env
+.env.local
+aws_credentials
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.swp
+*.swo
+*~
+.vimrc
+
+# Deployment artifacts
+dist/
+build/
+coverage/
